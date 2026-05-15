@@ -1,0 +1,25 @@
+{
+  "llm": {
+    "provider": "groq",
+    "model": "llama-3.1-8b-instant",
+    "temperature": 0.2,
+    "max_tokens": 1024
+  },
+  "embeddings": {
+    "model": "all-MiniLM-L6-v2"
+  },
+  "vector_store": {
+    "index_path": "faiss_index",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "top_k": 4
+  },
+  "agent": {
+    "memory_window": 5,
+    "max_iterations": 6
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8000
+  }
+}
